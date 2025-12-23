@@ -1,0 +1,61 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crud </title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <button id="dark_mode">black</button>
+    <h1>Product Management Dashbord</h1>
+    <div class="container1">
+        <h2 id="h2">Add New Product</h2>
+        <label for="name">Product Name:</label>
+        <input type="text" class="Product_name">
+        <label for="name">Price :</label>
+        <input type="text" class="Product_price">
+        <label for="categories">Categorie</label>
+        <select name="categories" class="cc">
+            <option>Tech</option>
+            <option>clothing</option>
+            <option>home</option>
+            <option>dev</option>
+           
+        </select><br>
+        <div id="result"></div>
+        <button type="button" id="button">Add Product</button>
+<br><br>
+    </div>
+    <div class="tab">
+        <table border="1" class="tableau">
+            <tr>
+                <td>Id</td>
+                <td>Product Name</td>
+                <td>Price</td>
+                <td>Categorie</td>
+                <td>Actions</td>
+            </tr>
+            
+        </table>
+        <div id="total">Total Products : 0</div>
+    </div><br><br>
+    <div class="modifie" style="display: none;">
+        <h1>Modifie </h1>
+        <label for="name">Product Name:</label>
+        <input type="text" class="modified_name"><br><br>
+        <label for="name">Price :</label>
+        <input type="text" class="modified_price"><br>
+        <label for="categories">Categorie</label>
+        <select name="categories" class="tcc">
+            <option>Tech</option>
+            <option>clothing</option>
+            <option>home</option>
+            <option>dev</option>
+           
+        </select><br>
+        <button id="edit_data">Edit</button>
+    </div>
+   
+    <script src="app.js"></script>
+</body>
+</html>
